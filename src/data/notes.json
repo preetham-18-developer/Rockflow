@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Quantum Mechanics Foundations",
+        "points": [
+            "Wave-particle duality: light and matter exhibit both properties",
+            "Schrödinger Equation: the fundamental law of motion in QM",
+            "Heisenberg Uncertainty Principle: limits to measuring position and momentum"
+        ]
+    },
+    {
+        "title": "Electromagnetism",
+        "points": [
+            "Maxwell's Equations: four partial differential equations",
+            "Electric fields and magnetic fields are interrelated",
+            "Electromagnetic spectrum: from radio waves to gamma rays"
+        ]
+    },
+    {
+        "title": "Statistical Mechanics",
+        "points": [
+            "Microstates and Macrostates explanation",
+            "Entropy and the Second Law of Thermodynamics",
+            "Boltzmann Distribution: probability of finding a system in a state"
+        ]
+    }
+]

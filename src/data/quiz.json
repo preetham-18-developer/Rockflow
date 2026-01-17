@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "question": "Which principle limits the precision of measuring position and momentum?",
+        "options": [
+            "Exclusion Principle",
+            "Uncertainty Principle",
+            "Equivalence Principle",
+            "Superposition Principle"
+        ],
+        "answer": "Uncertainty Principle"
+    },
+    {
+        "id": 2,
+        "question": "Who developed the fundamental equation for quantum mechanics?",
+        "options": [
+            "Albert Einstein",
+            "Isaac Newton",
+            "Erwin Schrödinger",
+            "Marie Curie"
+        ],
+        "answer": "Erwin Schrödinger"
+    },
+    {
+        "id": 3,
+        "question": "What does a line chart typically show in data visualization?",
+        "options": [
+            "Part-to-whole relationships",
+            "Trends over time",
+            "Frequency distributions",
+            "Correlation between two variables"
+        ],
+        "answer": "Trends over time"
+    },
+    {
+        "id": 4,
+        "question": "In the context of the 'Professional Module', what is the purpose of a CSV file?",
+        "options": [
+            "Storing video data",
+            "Comma-Separated Values for tabular data",
+            "Creating 3D models",
+            "Running server-side scripts"
+        ],
+        "answer": "Comma-Separated Values for tabular data"
+    }
+]

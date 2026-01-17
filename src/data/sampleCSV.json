@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "month": "Jan",
+        "revenue": 4500,
+        "expenses": 3200,
+        "users": 120
+    },
+    {
+        "id": 2,
+        "month": "Feb",
+        "revenue": 5200,
+        "expenses": 3400,
+        "users": 150
+    },
+    {
+        "id": 3,
+        "month": "Mar",
+        "revenue": 4800,
+        "expenses": 3100,
+        "users": 140
+    },
+    {
+        "id": 4,
+        "month": "Apr",
+        "revenue": 6100,
+        "expenses": 4200,
+        "users": 200
+    },
+    {
+        "id": 5,
+        "month": "May",
+        "revenue": 5900,
+        "expenses": 3900,
+        "users": 180
+    },
+    {
+        "id": 6,
+        "month": "Jun",
+        "revenue": 7200,
+        "expenses": 4500,
+        "users": 250
+    },
+    {
+        "id": 7,
+        "month": "Jul",
+        "revenue": 6800,
+        "expenses": 4100,
+        "users": 230
+    }
+]

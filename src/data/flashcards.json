@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "question": "What is the Schrödinger Equation used for?",
+        "answer": "It is used to describe how the quantum state of a physical system changes over time."
+    },
+    {
+        "id": 2,
+        "question": "State the Heisenberg Uncertainty Principle.",
+        "answer": "It states that you cannot simultaneously know both the exact position and momentum of a particle."
+    },
+    {
+        "id": 3,
+        "question": "What are Maxwell's Equations?",
+        "answer": "A set of four equations that describe how electric and magnetic fields are generated and altered by each other and by charges and currents."
+    },
+    {
+        "id": 4,
+        "question": "What is Entropy?",
+        "answer": "A measure of the number of specific ways in which a thermodynamic system can be arranged, commonly understood as disorder."
+    }
+]
